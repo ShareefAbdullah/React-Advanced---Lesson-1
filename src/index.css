@@ -11,3 +11,18 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.App {
+  width: 600px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+ul {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
